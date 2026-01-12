@@ -1,0 +1,18 @@
+{
+    "lastUpdated": "2026-01-12",
+    "sourceUrl": "https://ai.google.dev/pricing",
+    "models": [
+        {
+            "name": "gemini-2.5-pro",
+            "input_per_1m": 1.25,
+            "output_per_1m": 10.00,
+            "cached_input_per_1m": 0.31
+        },
+        {
+            "name": "gemini-2.0-flash",
+            "input_per_1m": 0.10,
+            "output_per_1m": 0.40,
+            "cached_input_per_1m": 0.025
+        }
+    ]
+}

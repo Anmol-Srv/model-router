@@ -1,0 +1,24 @@
+{
+    "lastUpdated": "2026-01-12",
+    "sourceUrl": "https://anthropic.com/pricing",
+    "models": [
+        {
+            "name": "claude-sonnet-4",
+            "input_per_1m": 3.00,
+            "output_per_1m": 15.00,
+            "cached_input_per_1m": 0.30
+        },
+        {
+            "name": "claude-opus-4",
+            "input_per_1m": 15.00,
+            "output_per_1m": 75.00,
+            "cached_input_per_1m": 1.50
+        },
+        {
+            "name": "claude-haiku-3.5",
+            "input_per_1m": 0.80,
+            "output_per_1m": 4.00,
+            "cached_input_per_1m": 0.08
+        }
+    ]
+}

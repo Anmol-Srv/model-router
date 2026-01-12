@@ -1,0 +1,36 @@
+{
+    "lastUpdated": "2026-01-12",
+    "sourceUrl": "https://openai.com/api/pricing",
+    "models": [
+        {
+            "name": "o3",
+            "input_per_1m": 10.00,
+            "output_per_1m": 40.00,
+            "cached_input_per_1m": 2.50
+        },
+        {
+            "name": "gpt-4.1",
+            "input_per_1m": 2.00,
+            "output_per_1m": 8.00,
+            "cached_input_per_1m": 0.50
+        },
+        {
+            "name": "gpt-4.1-mini",
+            "input_per_1m": 0.40,
+            "output_per_1m": 1.60,
+            "cached_input_per_1m": 0.10
+        },
+        {
+            "name": "gpt-4o",
+            "input_per_1m": 2.50,
+            "output_per_1m": 10.00,
+            "cached_input_per_1m": 1.25
+        },
+        {
+            "name": "gpt-4o-mini",
+            "input_per_1m": 0.15,
+            "output_per_1m": 0.60,
+            "cached_input_per_1m": 0.075
+        }
+    ]
+}

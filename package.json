@@ -1,0 +1,120 @@
+{
+  "name": "model-router-cursor",
+  "displayName": "Model Router for Cursor",
+  "description": "Recommends the best LLM for coding tasks using cost/success optimization with SWE-bench benchmarks",
+  "version": "0.1.0",
+  "publisher": "model-router",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Machine Learning",
+    "Other"
+  ],
+  "keywords": [
+    "ai",
+    "llm",
+    "cursor",
+    "model",
+    "router",
+    "gemini"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "modelRouter.recommendModel",
+        "title": "Model Router: Get Recommendation"
+      },
+      {
+        "command": "modelRouter.openDashboard",
+        "title": "Model Router: Open Dashboard"
+      },
+      {
+        "command": "modelRouter.configureModelCatalog",
+        "title": "Model Router: Configure Models"
+      }
+    ],
+    "configuration": {
+      "title": "Model Router",
+      "properties": {
+        "modelRouter.weights.quality": {
+          "type": "number",
+          "default": 0.4,
+          "description": "Weight for model quality/benchmark score (0-1)"
+        },
+        "modelRouter.weights.fit": {
+          "type": "number",
+          "default": 0.2,
+          "description": "Weight for context window fit (0-1)"
+        },
+        "modelRouter.weights.speed": {
+          "type": "number",
+          "default": 0.1,
+          "description": "Weight for latency/speed preference (0-1)"
+        },
+        "modelRouter.weights.cost": {
+          "type": "number",
+          "default": 0.3,
+          "description": "Weight for cost optimization (0-1)"
+        },
+        "modelRouter.maxCostPerRequest": {
+          "type": "number",
+          "default": 2.00,
+          "description": "Maximum cost per request in USD"
+        },
+        "modelRouter.useGeminiCli": {
+          "type": "boolean",
+          "default": true,
+          "description": "Use Gemini CLI for difficulty assessment"
+        },
+        "modelRouter.geminiCliPath": {
+          "type": "string",
+          "default": "gemini",
+          "description": "Path to Gemini CLI executable"
+        },
+        "modelRouter.geminiCliTimeout": {
+          "type": "number",
+          "default": 30000,
+          "description": "Timeout for Gemini CLI calls in milliseconds"
+        },
+        "modelRouter.noExternalContext": {
+          "type": "boolean",
+          "default": false,
+          "description": "Disable sending file contents to external models"
+        },
+        "modelRouter.contextWindowMargin": {
+          "type": "number",
+          "default": 0.85,
+          "description": "Maximum context window usage (0-1)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile",
+    "test": "node ./out/tests/runTests.js",
+    "lint": "eslint src --ext ts",
+    "benchmarks:update": "npx ts-node scripts/update-benchmarks.ts",
+    "pricing:update": "npx ts-node scripts/update-pricing.ts"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "@vscode/test-electron": "^2.3.8",
+    "eslint": "^8.54.0",
+    "glob": "^13.0.0",
+    "mocha": "^10.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  }
+}

@@ -1,0 +1,69 @@
+{
+    "lastUpdated": "2026-01-12",
+    "sourceUrl": "https://www.swebench.com",
+    "models": [
+        {
+            "name": "o3",
+            "score_verified": 0.714,
+            "score_lite": null,
+            "agent": "OpenAI Internal",
+            "date": "2026-01-05"
+        },
+        {
+            "name": "claude-sonnet-4",
+            "score_verified": 0.727,
+            "score_lite": 0.645,
+            "agent": "Claude Code",
+            "date": "2026-01-08"
+        },
+        {
+            "name": "gemini-2.5-pro",
+            "score_verified": 0.639,
+            "score_lite": 0.582,
+            "agent": "Gemini CLI",
+            "date": "2026-01-06"
+        },
+        {
+            "name": "gpt-4.1",
+            "score_verified": 0.549,
+            "score_lite": 0.432,
+            "agent": "OpenAI Codex CLI",
+            "date": "2026-01-10"
+        },
+        {
+            "name": "gpt-4.1-mini",
+            "score_verified": 0.396,
+            "score_lite": 0.318,
+            "agent": "OpenAI Codex CLI",
+            "date": "2026-01-10"
+        },
+        {
+            "name": "gpt-4o",
+            "score_verified": 0.387,
+            "score_lite": 0.312,
+            "agent": "OpenAI Agents",
+            "date": "2025-12-15"
+        },
+        {
+            "name": "claude-haiku-3.5",
+            "score_verified": 0.412,
+            "score_lite": 0.338,
+            "agent": "Claude Code",
+            "date": "2025-12-20"
+        },
+        {
+            "name": "deepseek-v3",
+            "score_verified": 0.424,
+            "score_lite": 0.348,
+            "agent": "Aider",
+            "date": "2025-12-18"
+        },
+        {
+            "name": "gemini-2.0-flash",
+            "score_verified": 0.318,
+            "score_lite": 0.265,
+            "agent": "Gemini CLI",
+            "date": "2025-12-10"
+        }
+    ]
+}

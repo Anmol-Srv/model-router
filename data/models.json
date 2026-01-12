@@ -1,0 +1,205 @@
+{
+    "lastUpdated": "2026-01-12",
+    "models": [
+        {
+            "name": "o3",
+            "displayName": "OpenAI o3",
+            "provider": "openai",
+            "context_window_tokens": 200000,
+            "benchmarks": {
+                "swebench_verified": 0.714
+            },
+            "pricing": {
+                "input_per_1m": 10.00,
+                "output_per_1m": 40.00
+            },
+            "latency_class": "slow",
+            "strengths": [
+                "architecture",
+                "complex-refactor",
+                "security"
+            ],
+            "weaknesses": [],
+            "enabled": true
+        },
+        {
+            "name": "claude-sonnet-4",
+            "displayName": "Claude Sonnet 4",
+            "provider": "anthropic",
+            "context_window_tokens": 200000,
+            "benchmarks": {
+                "swebench_verified": 0.727
+            },
+            "pricing": {
+                "input_per_1m": 3.00,
+                "output_per_1m": 15.00
+            },
+            "latency_class": "medium",
+            "strengths": [
+                "architecture",
+                "refactor",
+                "tests",
+                "feature"
+            ],
+            "weaknesses": [],
+            "enabled": true
+        },
+        {
+            "name": "gemini-2.5-pro",
+            "displayName": "Gemini 2.5 Pro",
+            "provider": "google",
+            "context_window_tokens": 1000000,
+            "benchmarks": {
+                "swebench_verified": 0.639
+            },
+            "pricing": {
+                "input_per_1m": 1.25,
+                "output_per_1m": 10.00
+            },
+            "latency_class": "medium",
+            "strengths": [
+                "architecture",
+                "refactor",
+                "docs"
+            ],
+            "weaknesses": [],
+            "enabled": true
+        },
+        {
+            "name": "gpt-4.1",
+            "displayName": "GPT-4.1",
+            "provider": "openai",
+            "context_window_tokens": 1000000,
+            "benchmarks": {
+                "swebench_verified": 0.549
+            },
+            "pricing": {
+                "input_per_1m": 2.00,
+                "output_per_1m": 8.00
+            },
+            "latency_class": "medium",
+            "strengths": [
+                "architecture",
+                "refactor",
+                "feature"
+            ],
+            "weaknesses": [],
+            "enabled": true
+        },
+        {
+            "name": "gpt-4.1-mini",
+            "displayName": "GPT-4.1 Mini",
+            "provider": "openai",
+            "context_window_tokens": 1000000,
+            "benchmarks": {
+                "swebench_verified": 0.396
+            },
+            "pricing": {
+                "input_per_1m": 0.40,
+                "output_per_1m": 1.60
+            },
+            "latency_class": "fast",
+            "strengths": [
+                "bugfix",
+                "refactor",
+                "docs"
+            ],
+            "weaknesses": [
+                "architecture"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "gpt-4o",
+            "displayName": "GPT-4o",
+            "provider": "openai",
+            "context_window_tokens": 128000,
+            "benchmarks": {
+                "swebench_verified": 0.387
+            },
+            "pricing": {
+                "input_per_1m": 2.50,
+                "output_per_1m": 10.00
+            },
+            "latency_class": "fast",
+            "strengths": [
+                "bugfix",
+                "docs"
+            ],
+            "weaknesses": [
+                "architecture"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "claude-haiku-3.5",
+            "displayName": "Claude Haiku 3.5",
+            "provider": "anthropic",
+            "context_window_tokens": 200000,
+            "benchmarks": {
+                "swebench_verified": 0.412
+            },
+            "pricing": {
+                "input_per_1m": 0.80,
+                "output_per_1m": 4.00
+            },
+            "latency_class": "fast",
+            "strengths": [
+                "bugfix",
+                "refactor",
+                "docs",
+                "tests"
+            ],
+            "weaknesses": [
+                "architecture"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "deepseek-v3",
+            "displayName": "DeepSeek V3",
+            "provider": "deepseek",
+            "context_window_tokens": 128000,
+            "benchmarks": {
+                "swebench_verified": 0.424
+            },
+            "pricing": {
+                "input_per_1m": 0.27,
+                "output_per_1m": 1.10
+            },
+            "latency_class": "medium",
+            "strengths": [
+                "bugfix",
+                "refactor",
+                "feature"
+            ],
+            "weaknesses": [
+                "architecture"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "gemini-2.0-flash",
+            "displayName": "Gemini 2.0 Flash",
+            "provider": "google",
+            "context_window_tokens": 1000000,
+            "benchmarks": {
+                "swebench_verified": 0.318
+            },
+            "pricing": {
+                "input_per_1m": 0.10,
+                "output_per_1m": 0.40
+            },
+            "latency_class": "fast",
+            "strengths": [
+                "docs",
+                "bugfix"
+            ],
+            "weaknesses": [
+                "architecture",
+                "security"
+            ],
+            "enabled": true
+        }
+    ]
+}
